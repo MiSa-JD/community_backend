@@ -6,4 +6,8 @@ app.get('/', (req: Request, res: Response) => {
   res.send('Hello World!');
 });
 
+app.get('/hi', (req: Request, res: Response) => {
+  res.send('hihi');
+});
+
 app.listen(3000);
